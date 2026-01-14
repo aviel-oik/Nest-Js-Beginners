@@ -106,6 +106,17 @@ nest new Nest-Js-Beginners
 
 Lancer le serveur -> npm run start:dev
 
-nest generate module hello
-nest generate controller hello 
-nest generate service time"# Nest-Js-Beginners" 
+nest generate module assignments
+nest generate controller assignments 
+nest generate service assignments
+
+JWT, ... -> npm install @nestjs/jwt @nestjs/passport passport passport-jwt bcrypt
+
+ORM, sequelize, mysql2, ... -> npm install --save @nestjs/sequelize sequelize sequelize-typescript mysql2
+
+bycrypt -> npm install bcrypt
+           npm install -D @types/bcrypt
+
+calass-validator -> npm install class-validator class-transformer
+
+creer CRUD -> nest g resource yoav
